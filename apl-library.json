@@ -1,0 +1,20 @@
+{
+  "name": "pynetbox",
+  "package": "pynetbox",
+  "version": "1.0.0",
+  "title": "مكتبة pynetbox — مكتبة pynetbox للغة APL للغة APL",
+  "description": "مكتبة pynetbox للغة APL. كلمات عربية للغة APL تلف حزمة pynetbox.",
+  "entry": "pynetbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pynetbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pynetbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pynetbox"
+}
